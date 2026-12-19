@@ -616,21 +616,13 @@ function App() {
               <span>5-star rated mobile detailing</span>
             </motion.div>
             <motion.h1
-              className="text-4xl md:text-6xl font-extrabold leading-tight mb-5"
+              className="text-4xl md:text-6xl font-extrabold leading-tight mb-8"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              Professional Mobile Car Detailing
+              Professional Mobile Car Detailing in Azusa &amp; the San Gabriel Valley
             </motion.h1>
-            <motion.p
-              className="text-lg md:text-xl text-blue-100 mb-8"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.2 }}
-            >
-              We bring the car wash to you. Premium detailing services at your home or office.
-            </motion.p>
             <motion.div
               className="flex flex-col sm:flex-row gap-3"
               initial={{ opacity: 0, y: 20 }}
@@ -1117,8 +1109,8 @@ function App() {
             <div className="text-center md:text-right">
               <p className="text-sm mb-2">© 2023 Plan A Auto Spa. All rights reserved.</p>
               <div className="flex space-x-4 justify-center md:justify-end">
-                <a href="#" className="hover:text-blue-200 transition-colors">Privacy Policy</a>
-                <a href="#" className="hover:text-blue-200 transition-colors">Terms of Service</a>
+                <a href="/privacy-policy" className="hover:text-blue-200 transition-colors">Privacy Policy</a>
+                <a href="/terms-of-service" className="hover:text-blue-200 transition-colors">Terms of Service</a>
               </div>
             </div>
           </div>
@@ -1397,7 +1389,7 @@ function App() {
                       htmlFor="terms"
                       className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
                     >
-                      I agree to the terms and conditions and understand that cancellations must be made at least 24 hours in advance.
+                      I agree to the <a href="/terms-of-service" target="_blank" rel="noopener noreferrer" className="underline text-primary">Terms of Service</a> and understand that cancellations must be made at least 24 hours in advance.
                     </label>
                   </div>
                   
