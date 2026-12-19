@@ -616,13 +616,21 @@ function App() {
               <span>5-star rated mobile detailing</span>
             </motion.div>
             <motion.h1
-              className="text-4xl md:text-6xl font-extrabold leading-tight mb-8"
+              className="text-4xl md:text-6xl font-extrabold leading-tight mb-5"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
               Professional Mobile Car Detailing in Azusa &amp; the San Gabriel Valley
             </motion.h1>
+            <motion.p
+              className="text-lg md:text-xl text-blue-100 mb-8"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+            >
+              Premium detailing services at your home or office.
+            </motion.p>
             <motion.div
               className="flex flex-col sm:flex-row gap-3"
               initial={{ opacity: 0, y: 20 }}
